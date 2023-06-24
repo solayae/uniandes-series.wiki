@@ -23,6 +23,11 @@
 * Consulta: Es la acción de buscar y obtener información sobre una serie, una categoría, un director, un actor o una plataforma en la aplicación.
 
 * Creación: Es el proceso de agregar un nuevo elemento a la aplicación, como una nueva serie, una nueva categoría, un nuevo director o un nuevo actor.
+
 * Agregar: Es la acción de asociar un elemento existente a otro elemento. Por ejemplo, agregar una categoría a una serie o agregar un actor a una serie.
+
+## Modelo conceptual
+
+En el siguiente enlace se encuentra el modelo conceptual construido en Gen My Model: https://app.genmymodel.com/api/projects/_8yxkoPXXEe2WPKO9eknDFA/diagrams/_8yyLsvXXEe2WPKO9eknDFA/svg
 
 
